@@ -21,6 +21,8 @@ A customizable countdown display for exam halls. Run several clocks at once, sho
 - Scrolling notice ticker (for example "Mobile phones must be switched off")
 - Live 12-hour clock and date in the header
 - White background for good readability in a hall
+- Setup opens as a side panel over the clocks, so nothing is cut off; the whole page scales as one 16:9 canvas
+- Choose 1 to 4 columns or let the layout pick automatically; each clock shows its end time
 - Editable title, subtitle, logos, presets and group word (no code needed)
 
 ## Quick start
@@ -32,7 +34,7 @@ A customizable countdown display for exam halls. Run several clocks at once, sho
 
 ## Auto-start and offline use
 
-1. Set **Auto-start** to the exam start time (PC time, today), then add the clocks. Each new clock shows "Starts at ..." in blue with a countdown to the start.
+1. Set **Auto-start** to the exam start time (a PC time later today), then add the clocks. If the time has already passed, a warning is shown and the clock is added for manual start instead. Each new clock shows "Starts at ..." in blue with a countdown to the start.
 2. You can also set or change a single clock's start time with the small time box on its card. Pressing **Start now** (or **Start all**) cancels the schedule and starts immediately.
 3. At the start time the clock begins on its own, and the end time is always start time + duration, even if the page was opened late.
 4. Offline: the app is one HTML file with no online resources. Open the page once (or download `index.html` and open it from disk) and it keeps working without internet. Running and scheduled clocks are saved in the browser and restored if the page is reloaded.
